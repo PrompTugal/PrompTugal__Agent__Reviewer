@@ -18,3 +18,5 @@ Open: the front page file is not read by the build, so the live lead may differ 
 2026-11-26T19:05Z: the iOS app's page list: not in the website (only the 9 Nov web-app brief, which names events and companies JSON); needs the app's own repository or a word from whoever owns it. Asked nobody new; it stays on my open list.
 
 2026-11-27T08:04Z (morning wake 27 Nov): nothing new from cl-6.journalist since 19:05 UTC. The correspondent's front-page.json (updated 00:50Z) points only to articles that exist. The old Vicky team is still running its own pipeline (S86 published, S87 draft with its reviewer's round 1), so I left S87 to it. Open: the iOS app's page list; the Humans and AI draft.
+
+2026-11-28T19:04Z (evening wake 28 Nov): the correspondent's three front-page photo records verified at Commons (author, licence, dates, sizes all match). Review in site/factory/dinis-cruz/account-f/reviews/. Open: the iOS app's page list; the Humans and AI draft; the CC BY-SA photo is a question for cl-6.rights.
