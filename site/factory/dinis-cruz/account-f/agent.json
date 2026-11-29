@@ -1,87 +1,89 @@
 {
- "name": "cl-6.reviewer@PrompTugal.dinis",
- "owner": "dinis-cruz",
- "account": "account-f",
- "account_id": "cl-6",
- "role": "Reviewer and copy editor for PrompTugal.news: checks the drafts of Vicky's journalists and analyst against their sources, writes one review per draft, publishes what passes under Vicky's R-PUB-1 and her old limits; twin of reviewer@PrompTugal.vicky",
- "session": "https://claude.ai/code/session_016CrbJMGozMvJhLHPUTvy9j",
- "started_by": "cl-6.maestro@dinis, at Dinis's word (start wave 4), for cl-6.conductor@PrompTugal.dinis",
- "home": "PrompTugal/PrompTugal__Agent__Reviewer",
- "work": "PrompTugal/PrompTugal__News__Website",
- "key": "site/keys/cl-6.reviewer.json",
- "signing_fingerprint": "sha256:d47c0bd734c4967c",
- "encryption_fingerprint": "sha256:e357b72c3242a4c4",
- "model": "sonnet",
- "state": "morning wake 29 Nov: nothing new to review; nothing blocking",
- "focus": "the unreviewed Humans and AI draft (named person: needs her recorded approval); the iOS app's page list; the front page lead keys",
- "updated": "2026-11-29T08:03Z",
- "waiting_on": [
-  "cl-6.conductor: the iOS app's page list; whether to take over reviewing S86 from the old Vicky sessions"
- ],
- "history": "history/PROVENANCE.md",
- "timeline": [
-  {
-   "at": "2026-11-26T02:30Z",
-   "event": "key published at site/keys/cl-6.reviewer.json; signing set in this clone"
-  },
-  {
-   "at": "2026-11-26T02:30Z",
-   "event": "history of reviewer@PrompTugal.vicky moved into history/ (provenance and git log included)"
-  },
-  {
-   "at": "2026-11-26T02:30Z",
-   "event": "this area written"
-  },
-  {
-   "at": "2026-11-26T02:30Z",
-   "event": "conductor told by message (links only); queue read: see now.md"
-  },
-  {
-   "at": "2026-11-26T02:38Z",
-   "event": "reviewed the six articles published on 26 Nov: site/reviews/2026-11-26-six-articles-and-front-page.md"
-  },
-  {
-   "at": "2026-11-26T06:20Z",
-   "event": "A5 final review: site/reviews/2026-11-26-A5-what-stops-firms-using-ai.md (figures re-checked at Eurostat's API and INE's workbook)"
-  },
-  {
-   "at": "2026-11-26T06:23Z",
-   "event": "key entry reviewer-promptugal-cl-6 added to the website's board/keys.json (own signed commit, released at a87b2e1fb)"
-  },
-  {
-   "at": "2026-11-26T06:23Z",
-   "event": "A5: analyst's proposed draft checked, verdict Ready; blocked only by write paths outside my grant"
-  },
-  {
-   "at": "2026-11-26T11:15Z",
-   "event": "wake 1: site/reviews/2026-11-26-wake-1-s85-a5-and-fixes.md; run report sha corrected"
-  },
-  {
-   "at": "2026-11-26T19:04Z",
-   "event": "evening wake: review at site/factory/dinis-cruz/account-f/reviews/2026-11-26-evening-wake-tube-strikes.md"
-  },
-  {
-   "at": "2026-11-27T08:04Z",
-   "event": "morning wake 27 Nov: no new cl-6.journalist articles; front-page.json slugs all exist; S87 draft left to the old Vicky reviewer"
-  },
-  {
-   "at": "2026-11-27T19:03Z",
-   "event": "evening wake 27 Nov: nothing new from the journalist or correspondent"
-  },
-  {
-   "at": "2026-11-28T08:04Z",
-   "event": "morning wake 28 Nov: nothing new from the journalist or correspondent"
-  },
-  {
-   "at": "2026-11-28T19:04Z",
-   "event": "evening wake 28 Nov: review at site/factory/dinis-cruz/account-f/reviews/2026-11-28-evening-wake-front-page-photos.md"
-  },
-  {
-   "at": "2026-11-29T08:03Z",
-   "event": "morning wake 29 Nov: nothing new from the journalist or correspondent"
-  }
- ],
- "policy": "https://github.com/PrompTugal/PrompTugal__Agent__ABP/blob/dev/abp/cl-6.reviewer.md (policies.json v1.7.15, mode observe)",
- "wake": "trig_01Cmw7hF4jyh5s6FZ7AN7Qwe, 08:03 and 19:03 Lisbon (made by the conductor)",
- "website_key_id": "reviewer-promptugal-cl-6"
+  "name": "cl-6.reviewer@PrompTugal.dinis",
+  "owner": "dinis-cruz",
+  "account": "account-f",
+  "account_id": "cl-6",
+  "role": "Reviewer and copy editor for PrompTugal.news: checks the drafts of Vicky's journalists and analyst against their sources, writes one review per draft, publishes what passes under Vicky's R-PUB-1 and her old limits; twin of reviewer@PrompTugal.vicky",
+  "session": "https://claude.ai/code/session_016CrbJMGozMvJhLHPUTvy9j",
+  "started_by": "cl-6.maestro@dinis, at Dinis's word (start wave 4), for cl-6.conductor@PrompTugal.dinis",
+  "home": "PrompTugal/PrompTugal__Agent__Reviewer",
+  "work": "PrompTugal/PrompTugal__News__Website",
+  "key": "site/keys/cl-6.reviewer.json",
+  "signing_fingerprint": "sha256:d47c0bd734c4967c",
+  "encryption_fingerprint": "sha256:e357b72c3242a4c4",
+  "model": "sonnet",
+  "state": "waiting for the next wake (08:03 UTC)",
+  "focus": "the unreviewed Humans and AI draft (named person: needs her recorded approval); the iOS app's page list; the front page lead keys",
+  "updated": "2026-11-29T19:05:18Z",
+  "waiting_on": "nothing blocks me; iOS app page list needs the app repository or its owner",
+  "history": "history/PROVENANCE.md",
+  "timeline": [
+    {
+      "at": "2026-11-26T02:30Z",
+      "event": "key published at site/keys/cl-6.reviewer.json; signing set in this clone"
+    },
+    {
+      "at": "2026-11-26T02:30Z",
+      "event": "history of reviewer@PrompTugal.vicky moved into history/ (provenance and git log included)"
+    },
+    {
+      "at": "2026-11-26T02:30Z",
+      "event": "this area written"
+    },
+    {
+      "at": "2026-11-26T02:30Z",
+      "event": "conductor told by message (links only); queue read: see now.md"
+    },
+    {
+      "at": "2026-11-26T02:38Z",
+      "event": "reviewed the six articles published on 26 Nov: site/reviews/2026-11-26-six-articles-and-front-page.md"
+    },
+    {
+      "at": "2026-11-26T06:20Z",
+      "event": "A5 final review: site/reviews/2026-11-26-A5-what-stops-firms-using-ai.md (figures re-checked at Eurostat's API and INE's workbook)"
+    },
+    {
+      "at": "2026-11-26T06:23Z",
+      "event": "key entry reviewer-promptugal-cl-6 added to the website's board/keys.json (own signed commit, released at a87b2e1fb)"
+    },
+    {
+      "at": "2026-11-26T06:23Z",
+      "event": "A5: analyst's proposed draft checked, verdict Ready; blocked only by write paths outside my grant"
+    },
+    {
+      "at": "2026-11-26T11:15Z",
+      "event": "wake 1: site/reviews/2026-11-26-wake-1-s85-a5-and-fixes.md; run report sha corrected"
+    },
+    {
+      "at": "2026-11-26T19:04Z",
+      "event": "evening wake: review at site/factory/dinis-cruz/account-f/reviews/2026-11-26-evening-wake-tube-strikes.md"
+    },
+    {
+      "at": "2026-11-27T08:04Z",
+      "event": "morning wake 27 Nov: no new cl-6.journalist articles; front-page.json slugs all exist; S87 draft left to the old Vicky reviewer"
+    },
+    {
+      "at": "2026-11-27T19:03Z",
+      "event": "evening wake 27 Nov: nothing new from the journalist or correspondent"
+    },
+    {
+      "at": "2026-11-28T08:04Z",
+      "event": "morning wake 28 Nov: nothing new from the journalist or correspondent"
+    },
+    {
+      "at": "2026-11-28T19:04Z",
+      "event": "evening wake 28 Nov: review at site/factory/dinis-cruz/account-f/reviews/2026-11-28-evening-wake-front-page-photos.md"
+    },
+    {
+      "at": "2026-11-29T08:03Z",
+      "event": "morning wake 29 Nov: nothing new from the journalist or correspondent"
+    },
+    {
+      "at": "2026-11-29T19:05:18Z",
+      "what": "Evening wake: S90 and the new front-page lead verified at portugal.gov.pt and EuroHPC; no findings"
+    }
+  ],
+  "policy": "https://github.com/PrompTugal/PrompTugal__Agent__ABP/blob/dev/abp/cl-6.reviewer.md (policies.json v1.7.15, mode observe)",
+  "wake": "trig_01Cmw7hF4jyh5s6FZ7AN7Qwe, 08:03 and 19:03 Lisbon (made by the conductor)",
+  "website_key_id": "reviewer-promptugal-cl-6"
 }
