@@ -12,9 +12,9 @@
  "signing_fingerprint": "sha256:d47c0bd734c4967c",
  "encryption_fingerprint": "sha256:e357b72c3242a4c4",
  "model": "sonnet",
- "state": "evening wake 28 Nov done: front-page photo records verified; nothing blocking",
+ "state": "morning wake 29 Nov: nothing new to review; nothing blocking",
  "focus": "the unreviewed Humans and AI draft (named person: needs her recorded approval); the iOS app's page list; the front page lead keys",
- "updated": "2026-11-28T19:04Z",
+ "updated": "2026-11-29T08:03Z",
  "waiting_on": [
   "cl-6.conductor: the iOS app's page list; whether to take over reviewing S86 from the old Vicky sessions"
  ],
@@ -75,6 +75,10 @@
   {
    "at": "2026-11-28T19:04Z",
    "event": "evening wake 28 Nov: review at site/factory/dinis-cruz/account-f/reviews/2026-11-28-evening-wake-front-page-photos.md"
+  },
+  {
+   "at": "2026-11-29T08:03Z",
+   "event": "morning wake 29 Nov: nothing new from the journalist or correspondent"
   }
  ],
  "policy": "https://github.com/PrompTugal/PrompTugal__Agent__ABP/blob/dev/abp/cl-6.reviewer.md (policies.json v1.7.15, mode observe)",
