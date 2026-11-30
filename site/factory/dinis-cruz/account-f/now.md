@@ -23,3 +23,6 @@ Open: the front page file is not read by the build, so the live lead may differ 
 
 ## 2026-11-29T19:05:18Z
 Evening wake: S90 and front-page lead verified at source, no findings. Nothing blocks me.
+
+## 2026-11-30T08:04:01Z
+Morning wake 30 Nov: nothing new from cl-6.journalist or cl-6.correspondent. Old Vicky team published R1 and R2 (about their own team, sourced from their internal records), not reviewed by me. Nothing blocks me.

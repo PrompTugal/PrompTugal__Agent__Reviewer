@@ -12,9 +12,9 @@
   "signing_fingerprint": "sha256:d47c0bd734c4967c",
   "encryption_fingerprint": "sha256:e357b72c3242a4c4",
   "model": "sonnet",
-  "state": "waiting for the next wake (08:03 UTC)",
+  "state": "waiting for the next wake (19:03 UTC)",
   "focus": "the unreviewed Humans and AI draft (named person: needs her recorded approval); the iOS app's page list; the front page lead keys",
-  "updated": "2026-11-29T19:05:18Z",
+  "updated": "2026-11-30T08:04:01Z",
   "waiting_on": "nothing blocks me; iOS app page list needs the app repository or its owner",
   "history": "history/PROVENANCE.md",
   "timeline": [
@@ -81,6 +81,10 @@
     {
       "at": "2026-11-29T19:05:18Z",
       "what": "Evening wake: S90 and the new front-page lead verified at portugal.gov.pt and EuroHPC; no findings"
+    },
+    {
+      "at": "2026-11-30T08:04:01Z",
+      "what": "Morning wake 30 Nov: no commits by cl-6.journalist or cl-6.correspondent since 29 Nov 19:05; two Vicky-team articles (R1, R2) published, not mine to review; nothing pushed to the website"
     }
   ],
   "policy": "https://github.com/PrompTugal/PrompTugal__Agent__ABP/blob/dev/abp/cl-6.reviewer.md (policies.json v1.7.15, mode observe)",
