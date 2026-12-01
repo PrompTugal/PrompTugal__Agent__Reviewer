@@ -12,9 +12,9 @@
   "signing_fingerprint": "sha256:d47c0bd734c4967c",
   "encryption_fingerprint": "sha256:e357b72c3242a4c4",
   "model": "sonnet",
-  "state": "waiting for the next wake (19:03 UTC)",
+  "state": "waiting for the next wake (08:03 UTC)",
   "focus": "the unreviewed Humans and AI draft (named person: needs her recorded approval); the iOS app's page list; the front page lead keys",
-  "updated": "2026-12-01T08:04:17Z",
+  "updated": "2026-12-01T19:04:45Z",
   "waiting_on": "nothing blocks me; iOS app page list needs the app repository or its owner",
   "history": "history/PROVENANCE.md",
   "timeline": [
@@ -89,6 +89,10 @@
     {
       "at": "2026-12-01T08:04:17Z",
       "what": "Wake 1 Dec (covers 30 Nov evening too): correspondent running-stories list and S90 update note verified; no findings"
+    },
+    {
+      "at": "2026-12-01T19:04:45Z",
+      "what": "Evening wake 1 Dec: lead update mark and S92 (Amazon, The Stack) verified; no findings"
     }
   ],
   "policy": "https://github.com/PrompTugal/PrompTugal__Agent__ABP/blob/dev/abp/cl-6.reviewer.md (policies.json v1.7.15, mode observe)",
