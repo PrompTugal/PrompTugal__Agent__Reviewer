@@ -26,3 +26,6 @@ Evening wake: S90 and front-page lead verified at source, no findings. Nothing b
 
 ## 2026-11-30T08:04:01Z
 Morning wake 30 Nov: nothing new from cl-6.journalist or cl-6.correspondent. Old Vicky team published R1 and R2 (about their own team, sourced from their internal records), not reviewed by me. Nothing blocks me.
+
+## 2026-12-01T08:04:17Z
+Wake 1 Dec: running-stories list and S90 update verified, no findings. 30 Nov evening wake fired while idle; covered here. Nothing blocks me.

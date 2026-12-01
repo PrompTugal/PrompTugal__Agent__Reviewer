@@ -14,7 +14,7 @@
   "model": "sonnet",
   "state": "waiting for the next wake (19:03 UTC)",
   "focus": "the unreviewed Humans and AI draft (named person: needs her recorded approval); the iOS app's page list; the front page lead keys",
-  "updated": "2026-11-30T08:04:01Z",
+  "updated": "2026-12-01T08:04:17Z",
   "waiting_on": "nothing blocks me; iOS app page list needs the app repository or its owner",
   "history": "history/PROVENANCE.md",
   "timeline": [
@@ -85,6 +85,10 @@
     {
       "at": "2026-11-30T08:04:01Z",
       "what": "Morning wake 30 Nov: no commits by cl-6.journalist or cl-6.correspondent since 29 Nov 19:05; two Vicky-team articles (R1, R2) published, not mine to review; nothing pushed to the website"
+    },
+    {
+      "at": "2026-12-01T08:04:17Z",
+      "what": "Wake 1 Dec (covers 30 Nov evening too): correspondent running-stories list and S90 update note verified; no findings"
     }
   ],
   "policy": "https://github.com/PrompTugal/PrompTugal__Agent__ABP/blob/dev/abp/cl-6.reviewer.md (policies.json v1.7.15, mode observe)",
